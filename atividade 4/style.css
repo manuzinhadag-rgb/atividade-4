@@ -1,0 +1,45 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh ;
+    margin:0%;
+    background-image: url( jardime.jpg);
+}
+.caixa{
+     width: 100px;
+     height: 100px;
+     background-color: rgb(190, 141, 81);
+     border-radius: 10px;
+     position: relative;
+     animation: rodar 10s infinite ease-in-out;
+
+     /* animation: rodar 2s infinite; */
+     
+}
+img{
+     width: 5px;
+     background-color: aquamarine;
+     border-radius: 10px;
+     position: relative;
+     animation: rodar 5s infinite ease-in-out
+}
+@keyframes rodar {
+   0% {
+    
+            transform: translateX(300px)  rotate(0deg);
+            background-color: rgb(142, 175, 206);
+    }
+        
+     50%{
+        transform: translateX(25px) rotate( 360deg);
+        background-color: aqua;
+     }
+     100%{
+          transform: translateX(350px) rotate( 3600deg);
+          background-color: rgb(57, 110, 190);
+     }
+
+    }
+
+    
